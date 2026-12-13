@@ -1,6 +1,11 @@
 import React from "react";
 
 function card(props) {
+    const safeComment =
+        typeof props.comment === "string"
+            ? props.comment
+            : String(props.comment || "");
+
     return (
         <div
             style={{
@@ -10,7 +15,7 @@ function card(props) {
                 marginTop: 40,
             }}
         >
-            <h3>{props.comment}</h3>
+            <h3>{safeComment}</h3>
         </div>
     );
 }

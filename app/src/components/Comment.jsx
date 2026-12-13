@@ -4,9 +4,10 @@ function comment(props) {
     return (
         <div style={{ textAlign: "center", marginTop: 100 }}>
             <input
+                type="text"
+                value={props.value || ""}
                 onChange={props.change}
                 style={{
-                    type: "text",
                     height: 60,
                     width: 600,
                     marginBottom: 30,
@@ -15,7 +16,7 @@ function comment(props) {
             <br />
             <button
                 type="button"
-                class="btn btn-lg btn-outline-primary"
+                className="btn btn-lg btn-outline-primary"
                 onClick={props.click}
             >
                 Comment :)
